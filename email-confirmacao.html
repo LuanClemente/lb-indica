@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Confirme seu email — LB Indica</title>
+</head>
+<body style="margin:0;padding:0;background-color:#080808;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;">
+
+  <!-- Wrapper -->
+  <table width="100%" cellpadding="0" cellspacing="0" style="background-color:#080808;padding:40px 16px;">
+    <tr>
+      <td align="center">
+
+        <!-- Card -->
+        <table width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#111111;border:1px solid #222222;border-radius:20px;overflow:hidden;">
+
+          <!-- Header com gradiente neon -->
+          <tr>
+            <td style="background:linear-gradient(135deg,#ff2d9b,#a855f7,#00e5ff);padding:2px 0 0 0;">
+              <table width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td style="background:#111111;border-radius:18px 18px 0 0;padding:40px 40px 32px;text-align:center;">
+
+                    <!-- Logo -->
+                    <table cellpadding="0" cellspacing="0" style="margin:0 auto 24px;">
+                      <tr>
+                        <td style="background:linear-gradient(135deg,#ff2d9b,#a855f7);border-radius:14px;padding:12px 18px;text-align:center;">
+                          <span style="font-family:'Helvetica Neue',Arial,sans-serif;font-weight:900;font-size:22px;color:#ffffff;letter-spacing:1px;">LB</span>
+                        </td>
+                        <td style="padding-left:12px;vertical-align:middle;">
+                          <span style="font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:24px;color:#ffffff;">LB </span><span style="font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:24px;background:linear-gradient(135deg,#ff2d9b,#a855f7);-webkit-background-clip:text;color:#c084fc;">Indica</span>
+                        </td>
+                      </tr>
+                    </table>
+
+                    <!-- Tagline -->
+                    <p style="margin:0;font-size:12px;color:#505050;letter-spacing:0.12em;text-transform:uppercase;font-family:'Helvetica Neue',Arial,sans-serif;">
+                      Curadoria de Produtos &amp; Ofertas
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Divider neon line -->
+          <tr>
+            <td style="padding:0 40px;">
+              <div style="height:1px;background:linear-gradient(90deg,transparent,#a855f755,transparent);"></div>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding:40px 40px 32px;">
+
+              <!-- Ícone de email -->
+              <table cellpadding="0" cellspacing="0" style="margin:0 auto 28px;">
+                <tr>
+                  <td style="background:rgba(168,85,247,0.12);border:1px solid rgba(168,85,247,0.25);border-radius:50%;width:60px;height:60px;text-align:center;vertical-align:middle;">
+                    <span style="font-size:26px;line-height:60px;">✉️</span>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Heading -->
+              <h1 style="margin:0 0 12px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:26px;font-weight:800;color:#ffffff;text-align:center;line-height:1.2;">
+                Confirme seu email
+              </h1>
+
+              <!-- Subtitle -->
+              <p style="margin:0 0 32px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:15px;color:#707070;text-align:center;line-height:1.7;">
+                Olá! Obrigado por se cadastrar no <strong style="color:#c084fc;">LB Indica</strong>.<br/>
+                Clique no botão abaixo para ativar sua conta e começar a descobrir produtos incríveis.
+              </p>
+
+              <!-- CTA Button -->
+              <table cellpadding="0" cellspacing="0" style="margin:0 auto 32px;">
+                <tr>
+                  <td style="background:linear-gradient(135deg,#ff2d9b,#a855f7);border-radius:12px;padding:1px;">
+                    <table cellpadding="0" cellspacing="0">
+                      <tr>
+                        <td style="background:linear-gradient(135deg,#ff2d9b,#a855f7);border-radius:11px;padding:14px 40px;text-align:center;">
+                          <a href="{{ .ConfirmationURL }}" style="font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:15px;color:#ffffff;text-decoration:none;letter-spacing:0.02em;">
+                            ✓ &nbsp;Confirmar meu email
+                          </a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Info box -->
+              <table width="100%" cellpadding="0" cellspacing="0" style="background:rgba(168,85,247,0.06);border:1px solid rgba(168,85,247,0.15);border-radius:12px;">
+                <tr>
+                  <td style="padding:16px 20px;">
+                    <p style="margin:0;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:#707070;line-height:1.6;">
+                      🔒 &nbsp;Se você não criou uma conta no LB Indica, pode ignorar este email com segurança. Nenhuma ação é necessária.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+          <!-- Divider -->
+          <tr>
+            <td style="padding:0 40px;">
+              <div style="height:1px;background:#1e1e1e;"></div>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="padding:28px 40px;text-align:center;">
+              <p style="margin:0 0 8px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;color:#3a3a3a;">
+                © {{ now | date "2006" }} LB Indica &nbsp;·&nbsp; Curadoria de Produtos &amp; Ofertas
+              </p>
+              <p style="margin:0;font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;color:#2a2a2a;">
+                Feito com 🧡 no Brasil
+              </p>
+            </td>
+          </tr>
+
+        </table>
+        <!-- End Card -->
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

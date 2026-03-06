@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: #050505;
+    color: #d0d0d0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  ::selection { background: #ff2d9b; color: #050505; }
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: #0a0a0a; }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #ff2d9b, #a855f7, #00e5ff);
+    border-radius: 3px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: white;
+    overflow: hidden;
+    transition: all 0.3s;
+    background: linear-gradient(135deg, #ff2d9b, #a855f7);
+    box-shadow: 0 0 20px rgba(255,45,155,0.3);
+    border: none;
+    cursor: pointer;
+  }
+  .btn-primary:hover {
+    box-shadow: 0 0 35px rgba(255,45,155,0.55), 0 0 70px rgba(168,85,247,0.3);
+    transform: translateY(-2px);
+  }
+
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 24px;
+    border-radius: 12px;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    transition: all 0.3s;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #d0d0d0;
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+  }
+  .btn-outline:hover {
+    border-color: rgba(0,229,255,0.5);
+    color: #00e5ff;
+    box-shadow: 0 0 20px rgba(0,229,255,0.15);
+    background: rgba(0,229,255,0.05);
+  }
+
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.2s;
+    color: #707070;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  .btn-ghost:hover { color: #00e5ff; }
+
+  .card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 16px;
+    backdrop-filter: blur(12px);
+  }
+
+  .card-hover {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 16px;
+    backdrop-filter: blur(12px);
+    transition: all 0.4s;
+    cursor: pointer;
+  }
+  .card-hover:hover {
+    border-color: rgba(168,85,247,0.35);
+    background: rgba(168,85,247,0.06);
+    box-shadow: 0 0 30px rgba(168,85,247,0.12), 0 20px 60px rgba(0,0,0,0.4);
+    transform: translateY(-4px);
+  }
+
+  .glass {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.08);
+  }
+
+  .input-field {
+    width: 100%;
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.2s;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: #d0d0d0;
+  }
+  .input-field::placeholder { color: #505050; }
+  .input-field:focus {
+    border-color: rgba(168,85,247,0.5);
+    box-shadow: 0 0 0 3px rgba(168,85,247,0.1);
+    background: rgba(168,85,247,0.04);
+  }
+
+  .tag {
+    font-size: 11px;
+    font-family: 'Fira Code', monospace;
+    font-weight: 500;
+    padding: 3px 10px;
+    border-radius: 100px;
+    background: rgba(168,85,247,0.15);
+    color: #c084fc;
+    border: 1px solid rgba(168,85,247,0.25);
+    display: inline-block;
+  }
+
+  .section-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(22px, 4vw, 30px);
+    font-weight: 700;
+    color: white;
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #ff2d9b 0%, #a855f7 50%, #00e5ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    background-size: 200% auto;
+    animation: gradientShift 4s linear infinite;
+  }
+
+  .neon-text-pink  { color: #ff2d9b; text-shadow: 0 0 20px rgba(255,45,155,0.7), 0 0 40px rgba(255,45,155,0.3); }
+  .neon-text-cyan  { color: #00e5ff; text-shadow: 0 0 20px rgba(0,229,255,0.7), 0 0 40px rgba(0,229,255,0.3); }
+  .neon-text-purple{ color: #c084fc; text-shadow: 0 0 20px rgba(168,85,247,0.7), 0 0 40px rgba(168,85,247,0.3); }
+
+  .dot-grid {
+    background-image: radial-gradient(circle, rgba(255,255,255,0.06) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+
+  .badge-platform { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 6px; font-family: 'Fira Code', monospace; text-transform: uppercase; letter-spacing: 0.05em; }
+  .platform-mercadolivre { background: rgba(255,230,0,0.1); color: #ffe600; border: 1px solid rgba(255,230,0,0.2); }
+  .platform-shopee       { background: rgba(255,106,0,0.1); color: #ff6a00; border: 1px solid rgba(255,106,0,0.2); }
+  .platform-aliexpress   { background: rgba(255,45,60,0.1); color: #ff4444; border: 1px solid rgba(255,45,60,0.2); }
+  .platform-amazon       { background: rgba(255,153,0,0.1); color: #ff9900; border: 1px solid rgba(255,153,0,0.2); }
+  .platform-outro        { background: rgba(255,255,255,0.05); color: #707070; border: 1px solid rgba(255,255,255,0.1); }
+}
+
+@layer utilities {
+  .animate-delay-100  { animation-delay: 100ms; }
+  .animate-delay-200  { animation-delay: 200ms; }
+  .animate-delay-300  { animation-delay: 300ms; }
+  .animate-delay-400  { animation-delay: 400ms; }
+  .animate-delay-500  { animation-delay: 500ms; }
+  .animate-delay-700  { animation-delay: 700ms; }
+  .animate-delay-1000 { animation-delay: 1000ms; }
+  .opacity-0-init     { opacity: 0; }
+
+  @keyframes gradientShift {
+    0%   { background-position: 0% center; }
+    100% { background-position: 200% center; }
+  }
+}
